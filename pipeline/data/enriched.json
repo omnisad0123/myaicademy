@@ -1,0 +1,434 @@
+{
+  "lessons": [
+    {
+      "lessonId": "L1",
+      "summary": "Generative AI refers to systems that create new content rather than only classifying what already exists. A large language model is trained on huge amounts of text to predict the next token, and from that single skill emerges drafting, translation, and conversation.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Say Hello to Generative AI'?",
+          "options": [
+            "Say Hello to Generative AI",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Say Hello to Generative AI"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "Generative AI refers to systems that create new"
+        },
+        {
+          "question": "Which idea does 'Say Hello to Generative AI' emphasise?",
+          "options": [
+            "Generative AI refers to systems that create new content r…",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "Generative AI refers to systems that create new"
+        }
+      ],
+      "related": [
+        "L3",
+        "L2"
+      ]
+    },
+    {
+      "lessonId": "L2",
+      "summary": "Vague prompts produce vague answers. The single biggest upgrade is specificity: state the task, the audience, the format, and the constraints.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Prompting That Actually Works'?",
+          "options": [
+            "Prompting That Actually Works",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Prompting That Actually Works"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "Vague prompts produce vague answers."
+        },
+        {
+          "question": "Which idea does 'Prompting That Actually Works' emphasise?",
+          "options": [
+            "Vague prompts produce vague answers.",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "Vague prompts produce vague answers."
+        }
+      ],
+      "related": [
+        "L1",
+        "L3"
+      ]
+    },
+    {
+      "lessonId": "L3",
+      "summary": "Modern models accept images, audio, and documents, not just text. Upload a chart and ask for the trend; photograph a whiteboard and get clean notes; hand over a PDF and request a summary with page references.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Multi-Modal Basics: Beyond Text'?",
+          "options": [
+            "Multi-Modal Basics: Beyond Text",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Multi-Modal Basics: Beyond Text"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "Modern models accept images, audio, and documents, not"
+        },
+        {
+          "question": "Which idea does 'Multi-Modal Basics: Beyond Text' emphasise?",
+          "options": [
+            "Modern models accept images, audio, and documents, not ju…",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "Modern models accept images, audio, and documents, not"
+        }
+      ],
+      "related": [
+        "L1",
+        "L8"
+      ]
+    },
+    {
+      "lessonId": "L4",
+      "summary": "AI is a phenomenal research accelerator and a risky source of record. In this lesson we build a verification habit: ask for sources, open the sources, and check the claim appears where the model says it does.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Research with AI: Trust but Verify'?",
+          "options": [
+            "Research with AI: Trust but Verify",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Research with AI: Trust but Verify"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "AI is a phenomenal research accelerator and a"
+        },
+        {
+          "question": "Which idea does 'Research with AI: Trust but Verify' emphasise?",
+          "options": [
+            "AI is a phenomenal research accelerator and a risky sourc…",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "AI is a phenomenal research accelerator and a"
+        }
+      ],
+      "related": [
+        "L7",
+        "L3"
+      ]
+    },
+    {
+      "lessonId": "L5",
+      "summary": "An agent is a model in a loop: gather context, take an action, verify the result, repeat. We build a tiny agent that reads a to-do list, drafts emails for each item, and checks its own output against a rubric before marking the task done.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Build Your First AI Agent'?",
+          "options": [
+            "Build Your First AI Agent",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Build Your First AI Agent"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "An agent is a model in a loop:"
+        },
+        {
+          "question": "Which idea does 'Build Your First AI Agent' emphasise?",
+          "options": [
+            "An agent is a model in a loop: gather context, take an ac…",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "An agent is a model in a loop:"
+        }
+      ],
+      "related": [
+        "L7",
+        "L2"
+      ]
+    },
+    {
+      "lessonId": "L6",
+      "summary": "Instead of re-typing the same instructions, package them. A custom assistant bundles a system prompt, reference files, and tool access into something a teammate can reuse.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Custom GPTs and Reusable Assistants'?",
+          "options": [
+            "Custom GPTs and Reusable Assistants",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Custom GPTs and Reusable Assistants"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "Instead of re-typing the same instructions, package them."
+        },
+        {
+          "question": "Which idea does 'Custom GPTs and Reusable Assistants' emphasise?",
+          "options": [
+            "Instead of re-typing the same instructions, package them.",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "Instead of re-typing the same instructions, package them."
+        }
+      ],
+      "related": [
+        "L3",
+        "L10"
+      ]
+    },
+    {
+      "lessonId": "L7",
+      "summary": "We chain the pieces: a trigger (new file lands in a folder), a model step (summarize and tag it), a verification step (does the summary mention every section header? ), and an action (file it and notify the channel).",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Automate a Workflow End to End'?",
+          "options": [
+            "Automate a Workflow End to End",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Automate a Workflow End to End"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "We chain the pieces: a trigger (new file"
+        },
+        {
+          "question": "Which idea does 'Automate a Workflow End to End' emphasise?",
+          "options": [
+            "We chain the pieces: a trigger (new file lands in a folde…",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "We chain the pieces: a trigger (new file"
+        }
+      ],
+      "related": [
+        "L5",
+        "L4"
+      ]
+    },
+    {
+      "lessonId": "L8",
+      "summary": "Hand the model a messy CSV and ask for the story. We practice three moves: profile the data first (columns, ranges, gaps), ask for analysis in steps rather than one giant question, and demand the calculation behind every number it reports.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'AI for Data: From Spreadsheet to Insight'?",
+          "options": [
+            "AI for Data: From Spreadsheet to Insight",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "AI for Data: From Spreadsheet to Insight"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "Hand the model a messy CSV and ask"
+        },
+        {
+          "question": "Which idea does 'AI for Data: From Spreadsheet to Insight' emphasise?",
+          "options": [
+            "Hand the model a messy CSV and ask for the story.",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "Hand the model a messy CSV and ask"
+        }
+      ],
+      "related": [
+        "L3",
+        "L1"
+      ]
+    },
+    {
+      "lessonId": "L9",
+      "summary": "A prototype that works for you and a product that works for strangers are different things. We add the boring parts that make AI features shippable: input validation, output schema checks, a cost budget per user, a fallback when the model is down, and logging that lets you replay yesterday's failure.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Ship It: From Prototype to Product'?",
+          "options": [
+            "Ship It: From Prototype to Product",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Ship It: From Prototype to Product"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "A prototype that works for you and a"
+        },
+        {
+          "question": "Which idea does 'Ship It: From Prototype to Product' emphasise?",
+          "options": [
+            "A prototype that works for you and a product that works f…",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "A prototype that works for you and a"
+        }
+      ],
+      "related": [
+        "L10",
+        "L5"
+      ]
+    },
+    {
+      "lessonId": "L10",
+      "summary": "Close the course with judgment. We map the failure modes seen so far - hallucination, bias inherited from training data, confident wrongness, privacy leaks from pasting sensitive data - to daily habits: verify specific claims, never paste secrets, label AI-assisted work honestly, and keep a human accountable for every consequential decision.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Responsible AI in Daily Work'?",
+          "options": [
+            "Responsible AI in Daily Work",
+            "Database administration",
+            "Kernel development",
+            "Trusting output without checking"
+          ],
+          "correctIndex": 0,
+          "evidence": "Responsible AI in Daily Work"
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1,
+          "evidence": "Close the course with judgment."
+        },
+        {
+          "question": "Which idea does 'Responsible AI in Daily Work' emphasise?",
+          "options": [
+            "Close the course with judgment.",
+            "Spreadsheet macros",
+            "Manual data entry",
+            "Hardware soldering"
+          ],
+          "correctIndex": 0,
+          "evidence": "Close the course with judgment."
+        }
+      ],
+      "related": [
+        "L8",
+        "L6"
+      ]
+    }
+  ]
+}

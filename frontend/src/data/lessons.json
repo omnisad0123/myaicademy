@@ -1,0 +1,251 @@
+{
+  "course": {
+    "id": "genai-101",
+    "title": "Generative AI Foundations",
+    "lessonCount": 10
+  },
+  "lessons": [
+    {
+      "id": "L1",
+      "number": 1,
+      "title": "Say Hello to Generative AI",
+      "slides": [
+        {
+          "title": "Say Hello to Generative AI",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Say Hello to Generative AI",
+          "body": "Generative AI refers to systems that create new content rather than only classifying what already exists. A large language model is trained on huge amounts of text to predict the next token, and from that single skill emerges drafting, translation, and conversation."
+        },
+        {
+          "title": "Say Hello to Generative AI",
+          "body": "In this lesson we set expectations: the model has no database of facts, it has patterns. That is why it can write a poem about your dog but also why it can state a wrong date with total confidence."
+        },
+        {
+          "title": "Say Hello to Generative AI",
+          "body": "Treat outputs as drafts to verify, not answers to trust blindly."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "number": 2,
+      "title": "Prompting That Actually Works",
+      "slides": [
+        {
+          "title": "Prompting That Actually Works",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Prompting That Actually Works",
+          "body": "Vague prompts produce vague answers. The single biggest upgrade is specificity: state the task, the audience, the format, and the constraints."
+        },
+        {
+          "title": "Prompting That Actually Works",
+          "body": "Show one example of the output you want. Decompose big asks into numbered steps and tell the model what NOT to do."
+        },
+        {
+          "title": "Prompting That Actually Works",
+          "body": "In this lesson we rewrite three weak prompts into strong ones and watch the quality jump. The recipe to remember: role, task, format, constraints, example."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "number": 3,
+      "title": "Multi-Modal Basics: Beyond Text",
+      "slides": [
+        {
+          "title": "Multi-Modal Basics: Beyond Text",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Multi-Modal Basics: Beyond Text",
+          "body": "Modern models accept images, audio, and documents, not just text. Upload a chart and ask for the trend; photograph a whiteboard and get clean notes; hand over a PDF and request a summary with page references."
+        },
+        {
+          "title": "Multi-Modal Basics: Beyond Text",
+          "body": "The same prompting rules apply: be specific about what to extract and the format to return. We close with limits: small text in images, tables that lose alignment, and why you always spot-check extracted numbers."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "number": 4,
+      "title": "Research with AI: Trust but Verify",
+      "slides": [
+        {
+          "title": "Research with AI: Trust but Verify",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Research with AI: Trust but Verify",
+          "body": "AI is a phenomenal research accelerator and a risky source of record. In this lesson we build a verification habit: ask for sources, open the sources, and check the claim appears where the model says it does."
+        },
+        {
+          "title": "Research with AI: Trust but Verify",
+          "body": "We cover hallucinated citations, papers that sound real but do not exist, and how retrieval-backed tools reduce, but do not eliminate, the problem. The rule: the more specific the claim, the more it needs a primary source."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "number": 5,
+      "title": "Build Your First AI Agent",
+      "slides": [
+        {
+          "title": "Build Your First AI Agent",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Build Your First AI Agent",
+          "body": "An agent is a model in a loop: gather context, take an action, verify the result, repeat. We build a tiny agent that reads a to-do list, drafts emails for each item, and checks its own output against a rubric before marking the task done."
+        },
+        {
+          "title": "Build Your First AI Agent",
+          "body": "The two design rules that matter: give the agent a stopping condition, and never let it act on the world without a verification step in between."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "number": 6,
+      "title": "Custom GPTs and Reusable Assistants",
+      "slides": [
+        {
+          "title": "Custom GPTs and Reusable Assistants",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Custom GPTs and Reusable Assistants",
+          "body": "Instead of re-typing the same instructions, package them. A custom assistant bundles a system prompt, reference files, and tool access into something a teammate can reuse."
+        },
+        {
+          "title": "Custom GPTs and Reusable Assistants",
+          "body": "We build one for meeting notes: it ingests a transcript, extracts decisions and owners, and formats them the same way every time. Consistency, not creativity, is the goal of a reusable assistant."
+        },
+        {
+          "title": "Custom GPTs and Reusable Assistants",
+          "body": "We finish with versioning: when you improve the prompt, date it and keep the old one until the new one proves itself."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L7",
+      "number": 7,
+      "title": "Automate a Workflow End to End",
+      "slides": [
+        {
+          "title": "Automate a Workflow End to End",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Automate a Workflow End to End",
+          "body": "We chain the pieces: a trigger (new file lands in a folder), a model step (summarize and tag it), a verification step, and an action (file it and notify the channel). The lesson's core idea is the verification step: automation without checks just makes mistakes faster."
+        },
+        {
+          "title": "Automate a Workflow End to End",
+          "body": "We also cover idempotency: if the trigger fires twice, the workflow must not file the document twice."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L8",
+      "number": 8,
+      "title": "AI for Data: From Spreadsheet to Insight",
+      "slides": [
+        {
+          "title": "AI for Data: From Spreadsheet to Insight",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "AI for Data: From Spreadsheet to Insight",
+          "body": "Hand the model a messy CSV and ask for the story. We practice three moves: profile the data first (columns, ranges, gaps), ask for analysis in steps rather than one giant question, and demand the calculation behind every number it reports."
+        },
+        {
+          "title": "AI for Data: From Spreadsheet to Insight",
+          "body": "Models are good at proposing analyses and writing the code to run them, and bad at doing arithmetic in their head. So we make the model write code and we run the code."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L9",
+      "number": 9,
+      "title": "Ship It: From Prototype to Product",
+      "slides": [
+        {
+          "title": "Ship It: From Prototype to Product",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Ship It: From Prototype to Product",
+          "body": "A prototype that works for you and a product that works for strangers are different things. We add the boring parts that make AI features shippable: input validation, output schema checks, a cost budget per user, a fallback when the model is down, and logging that lets you replay yesterday's failure."
+        },
+        {
+          "title": "Ship It: From Prototype to Product",
+          "body": "If the demo is the fun half, this lesson is the half that gets you paid."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "number": 10,
+      "title": "Responsible AI in Daily Work",
+      "slides": [
+        {
+          "title": "Responsible AI in Daily Work",
+          "body": "What you will learn in this lesson."
+        },
+        {
+          "title": "Responsible AI in Daily Work",
+          "body": "Close the course with judgment. We map the failure modes seen so far: hallucination, bias inherited from training data, confident wrongness, privacy leaks from pasting sensitive data."
+        },
+        {
+          "title": "Responsible AI in Daily Work",
+          "body": "Then we turn them into daily habits: verify specific claims, never paste secrets, label AI-assisted work honestly, and keep a human accountable for every consequential decision. The course ends where lesson one began: the model is a powerful drafting partner, and you are the editor."
+        },
+        {
+          "title": "Recap",
+          "body": "You reached the end of this lesson. Tap Done to mark it complete."
+        }
+      ]
+    }
+  ]
+}

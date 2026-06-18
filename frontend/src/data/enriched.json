@@ -1,0 +1,365 @@
+{
+  "lessons": [
+    {
+      "lessonId": "L1",
+      "summary": "Generative AI refers to systems that create new content rather than only classifying what already exists. This lesson covers say hello to generative ai with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Say Hello to Generative AI'?",
+          "options": [
+            "Say Hello to Generative AI",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L2",
+      "summary": "Vague prompts produce vague answers. This lesson covers prompting that actually works with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Prompting That Actually Works'?",
+          "options": [
+            "Prompting That Actually Works",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L3",
+      "summary": "Modern models accept images, audio, and documents, not just text. This lesson covers multi-modal basics: beyond text with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Multi-Modal Basics: Beyond Text'?",
+          "options": [
+            "Multi-Modal Basics: Beyond Text",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ]
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L4",
+      "summary": "AI is a phenomenal research accelerator and a risky source of record. This lesson covers research with ai: trust but verify with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Research with AI: Trust but Verify'?",
+          "options": [
+            "Research with AI: Trust but Verify",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L5",
+      "summary": "An agent is a model in a loop: gather context, take an action, verify the result, repeat. This lesson covers build your first ai agent with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Build Your First AI Agent'?",
+          "options": [
+            "Build Your First AI Agent",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L6",
+      "summary": "Instead of re-typing the same instructions, package them. This lesson covers custom gpts and reusable assistants with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Custom GPTs and Reusable Assistants'?",
+          "options": [
+            "Custom GPTs and Reusable Assistants",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": [
+            0,
+            1
+          ]
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L7",
+      "summary": "We chain the pieces: a trigger (new file lands in a folder), a model step (summarize and tag it), a verification step, and an action (file it and notify the channel). This lesson covers automate a workflow end to end with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Automate a Workflow End to End'?",
+          "options": [
+            "Automate a Workflow End to End",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L8",
+      "summary": "Hand the model a messy CSV and ask for the story. This lesson covers ai for data: from spreadsheet to insight with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'AI for Data: From Spreadsheet to Insight'?",
+          "options": [
+            "AI for Data: From Spreadsheet to Insight",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "lessonId": "L9",
+      "summary": "A prototype that works for you and a product that works for strangers are different things. This lesson covers ship it: from prototype to product with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Ship It: From Prototype to Product'?",
+          "options": [
+            "Ship It: From Prototype to Product",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+    {
+      "lessonId": "L10",
+      "summary": "Close the course with judgment. This lesson covers responsible ai in daily work with practical examples.",
+      "quiz": [
+        {
+          "question": "What is the main topic of 'Responsible AI in Daily Work'?",
+          "options": [
+            "Responsible AI in Daily Work",
+            "Database administration",
+            "Kernel development",
+            "Knitting"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "According to the lesson, how should AI output be treated?",
+          "options": [
+            "As verified fact",
+            "As a draft to verify",
+            "As legal advice",
+            "As random noise"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Which habit does the course encourage?",
+          "options": [
+            "Trust without checking",
+            "Verification before use",
+            "Avoiding AI entirely",
+            "Sharing secrets freely"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    }
+  ]
+}

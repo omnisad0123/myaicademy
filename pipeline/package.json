@@ -1,0 +1,11 @@
+{
+  "name": "myaicademy-pipeline",
+  "version": "1.0.0",
+  "description": "Content-enrichment pipeline (Part B) — Node, mock-first",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test \"test/**/*.test.js\""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "myaicademy-service",
+  "version": "1.0.0",
+  "description": "Lesson-progress HTTP service (Part A) — Node + Express",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
